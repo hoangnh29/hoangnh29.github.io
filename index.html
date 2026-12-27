@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GoodLife</title>
+<meta name="description" content="Small, hand-made mobile games: Nova & Aria and Cleave.">
+<style>
+  :root { --bg:#14122b; --card:#221f45; --ink:#f4f1ff; --muted:#b7b1d9; --gold:#ffc23a; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:radial-gradient(circle at 50% -10%,#3a2f7a,var(--bg) 60%); color:var(--ink); min-height:100vh; }
+  main { max-width:760px; margin:0 auto; padding:64px 20px 48px; }
+  h1 { font-size:2.2rem; margin:0 0 4px; letter-spacing:.5px; }
+  .lead { color:var(--muted); margin:0 0 40px; }
+  .game { display:flex; gap:20px; align-items:center; background:var(--card); border-radius:20px; padding:20px; margin-bottom:18px; }
+  .game img { width:96px; height:96px; border-radius:22px; flex:none; }
+  .game h2 { margin:0 0 4px; font-size:1.25rem; }
+  .game p { margin:0 0 10px; color:var(--muted); }
+  .links a { color:var(--ink); margin-right:16px; font-size:.95rem; }
+  .links a.play { color:#14122b; background:var(--gold); padding:6px 14px; border-radius:999px; text-decoration:none; font-weight:600; }
+  footer { color:var(--muted); font-size:.85rem; margin-top:40px; }
+  @media (max-width:480px) { .game { flex-direction:column; text-align:center; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>GoodLife</h1>
+  <p class="lead">Small, hand-made mobile games.</p>
+
+  <section class="game">
+    <img src="img/nova-aria.png" alt="Nova &amp; Aria icon">
+    <div>
+      <h2>Nova &amp; Aria: Space Shooter</h2>
+      <p>Rescue Aria across 8 dream worlds in a cute, hand-drawn bullet-hell shooter.</p>
+      <div class="links">
+        <a class="play" href="https://play.google.com/store/apps/details?id=com.halvsygame.novaaria">Get it on Google Play</a>
+        <a href="https://telegra.ph/Nova--Aria--Privacy-Policy-12-26">Privacy policy</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="game">
+    <img src="img/cleave.png" alt="Cleave icon">
+    <div>
+      <h2>Cleave: Cut in Perfect Halves</h2>
+      <p>One swipe, two halves. Cut every shape as evenly as you can, in eight materials.</p>
+      <div class="links">
+        <a class="play" href="https://play.google.com/store/apps/details?id=com.halvsygame.cleave">Get it on Google Play</a>
+        <a href="https://telegra.ph/Cleave--Privacy-Policy-12-20">Privacy policy</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>Contact: use the developer email shown on each game's Google Play page.</footer>
+</main>
+</body>
+</html>
